@@ -34,7 +34,7 @@ private _weapon = [_fileName, "Weapon"] call filext_fnc_get;
 ```
 
 # SQF functions
-Please use the SQF API to communicate with extension:
+Please use the SQF API to communicate with extension. You can use raw `callExtension` call too, the only function which really needs special handling is `filext_fnc_get`.
 
 [filext_fnc_open - prepares file for manipulation](https://github.com/Vindicta-Team/FileXT/blob/master/Arma%20mod/addons/filext/functions/fn_open.sqf)
 
