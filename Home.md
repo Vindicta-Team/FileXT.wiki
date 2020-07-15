@@ -1,3 +1,6 @@
+# Storage Folder
+All files which can be accessed or created with addon are stored in `pathToAddon/storage` folder.
+
 # Principles
 - Data is stored as key-value pairs. Key is always a string, value is always a string too. Key should be unique, otherwise you will override value associated with another key - like `profileNamespace` in Arma.
 - `open` and `close` function names might be slightly misleading. Actual file read doesn't happen until you call the `read` function, and write does not happen until you call `write` function. `set`, `get` and similar functions perform their actions purely in RAM - just like `profileNamespace` in Arma.
