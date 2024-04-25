@@ -58,3 +58,7 @@ Please use the SQF API to communicate with extension. You can use raw `callExten
 [filext_fnc_deleteFile - deletes file from fily system](https://github.com/Vindicta-Team/FileXT/blob/master/Arma%20mod/addons/filext/functions/fn_deleteFile.sqf)
 
 [filext_fnc_fileExists - returns true if file with name exists in storage folder](https://github.com/Vindicta-Team/FileXT/blob/master/Arma%20mod/addons/filext/functions/fn_fileExists.sqf)
+
+# Common Mistakes
+- Battleye could block loading of the .dll file, try to disable Battleye through Arma Launcher.
+- If the extension can't write to a file, ensure that file name is good for the operating system. Some characters or file names are not supported. Easy way to check is by creating an empty file with that name through Explorer. You can read more here: https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file
